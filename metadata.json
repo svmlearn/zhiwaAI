@@ -1,0 +1,8 @@
+{
+  "name": "Zhiwa Interview AI",
+  "description": "A professional civil service interview training system featuring real-time assistance and deep AI analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
